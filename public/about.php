@@ -234,10 +234,14 @@ tailwind.config = {
 </footer>
 
 <script>
-// mobile menu toggle
-const hamburger=document.getElementById('hamburger');
-const mobileMenu=document.getElementById('mobile-menu');
-hamburger.addEventListener('click',()=>{mobileMenu.classList.toggle('hidden');});
+// mobile menu toggle (robust initialization)
+(function(){
+  const setup = () => {
+    const h=document.getElementById('hamburger'), m=document.getElementById('mobile-menu');
+    if (h && m) h.onclick=()=>m.classList.toggle('hidden');
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();
 </script>
 
 </body>
