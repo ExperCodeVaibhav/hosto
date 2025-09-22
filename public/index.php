@@ -33,11 +33,12 @@ tailwind.config = {
       <span class="font-extrabold text-xl">TECHNEXA</span>
     </a>
     <nav id="nav-links" class="hidden md:flex gap-6 text-sm">
-      <a href="#services" class="hover:text-secondary">Services</a>
-      <a href="#about" class="hover:text-secondary">About</a>
-      <a href="#process" class="hover:text-secondary">Process</a>
-      <a href="#projects" class="hover:text-secondary">Case Studies</a>
-      <a href="#contact" class="hover:text-secondary">Contact</a>
+      <a href="/services.php" class="hover:text-secondary">Services</a>
+      <a href="/about.php" class="hover:text-secondary">About</a>
+      <a href="/process.php" class="hover:text-secondary">Process</a>
+      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="/blog.php" class="hover:text-secondary">Blog</a>
+      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
       <a href="/contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
     </nav>
     <button id="hamburger" class="md:hidden flex flex-col gap-1.5">
@@ -48,11 +49,12 @@ tailwind.config = {
   </div>
   <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
     <div class="px-6 py-4 flex flex-col gap-4 text-sm">
-      <a href="#services" class="hover:text-secondary">Services</a>
-      <a href="#about" class="hover:text-secondary">About</a>
-      <a href="#process" class="hover:text-secondary">Process</a>
-      <a href="#projects" class="hover:text-secondary">Case Studies</a>
-      <a href="#contact" class="hover:text-secondary">Contact</a>
+      <a href="/services.php" class="hover:text-secondary">Services</a>
+      <a href="/about.php" class="hover:text-secondary">About</a>
+      <a href="/process.php" class="hover:text-secondary">Process</a>
+      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="/blog.php" class="hover:text-secondary">Blog</a>
+      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
       <a href="/contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
     </div>
   </div>
@@ -77,7 +79,7 @@ tailwind.config = {
     </p>
     <div class="mt-8 flex flex-wrap justify-center gap-4 fade-in-up">
       <a href="/contact.php" class="px-8 py-3 bg-secondary rounded-xl text-white hover:bg-accent">Request Consultation</a>
-      <a href="#services" class="px-8 py-3 border border-white/30 rounded-xl hover:bg-white/10">Explore Services</a>
+      <a href="/services.php" class="px-8 py-3 border border-white/30 rounded-xl hover:bg-white/10">Explore Services</a>
     </div>
   </div>
 </section>
