@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../config/db.php'; ?>
+<?php require_once __DIR__ . '/config/db.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +21,7 @@ tailwind.config = {
 </head>
 <body class="bg-slate-50 text-slate-900 antialiased">
 
-<!-- HEADER -->
+<!-- HEADER with hamburger -->
 <header class="fixed top-0 w-full bg-white/100 backdrop-blur z-50 shadow-sm">
   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
     <a href="/" class="flex items-center gap-3">
@@ -29,13 +29,13 @@ tailwind.config = {
       <span class="font-extrabold text-xl">TECHNEXA</span>
     </a>
     <nav id="nav-links" class="hidden md:flex gap-6 text-sm">
-      <a href="/services.php" class="hover:text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary font-semibold text-secondary">Our Clients</a>
-      <a href="/contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
     </nav>
     <button id="hamburger" class="md:hidden flex flex-col gap-1.5">
       <span class="w-6 h-0.5 bg-slate-800"></span>
@@ -45,13 +45,13 @@ tailwind.config = {
   </div>
   <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
     <div class="px-6 py-4 flex flex-col gap-4 text-sm">
-      <a href="/services.php" class="hover:text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary font-semibold text-secondary">Our Clients</a>
-      <a href="/contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
     </div>
   </div>
 </header>
@@ -229,19 +229,19 @@ tailwind.config = {
     <div>
       <h4 class="font-semibold mb-3">Company</h4>
       <ul class="space-y-2 text-sm text-slate-600">
-        <li><a href="/projects.php">Projects</a></li>
-        <li><a href="/clients.php">Clients</a></li>
-        <li><a href="/blog.php">Blog</a></li>
-        <li><a href="/contact.php">Contact</a></li>
+        <li><a href="projects.php">Projects</a></li>
+        <li><a href="clients.php">Clients</a></li>
+        <li><a href="contact.php">Contact</a></li>
       </ul>
     </div>
     <div>
       <h4 class="font-semibold mb-3">Contact</h4>
-      <p class="text-sm text-slate-600">hello@technexa.example<br>+91-00000-00000</p>
+      <p class="text-sm text-slate-600">technexa@technexasolutions.in<br>+91-81070-25579</p>
     </div>
   </div>
   <div class="text-center text-xs text-slate-500 py-4 border-t">© <?php echo date('Y'); ?> TECHNEXA. All rights reserved.</div>
 </footer>
+
 
 <script>
 // mobile menu toggle (robust initialization)

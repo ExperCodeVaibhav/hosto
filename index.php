@@ -1,4 +1,5 @@
-<?php require_once __DIR__ . '/../config/db.php'; ?>
+<?php require_once __DIR__ . '/config/db.php'  ?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,13 +34,13 @@ tailwind.config = {
       <span class="font-extrabold text-xl">TECHNEXA</span>
     </a>
     <nav id="nav-links" class="hidden md:flex gap-6 text-sm">
-      <a href="/services.php" class="hover:text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
-      <a href="/contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
     </nav>
     <button id="hamburger" class="md:hidden flex flex-col gap-1.5">
       <span class="w-6 h-0.5 bg-slate-800"></span>
@@ -49,13 +50,13 @@ tailwind.config = {
   </div>
   <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
     <div class="px-6 py-4 flex flex-col gap-4 text-sm">
-      <a href="/services.php" class="hover:text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
-      <a href="/contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
     </div>
   </div>
 </header>
@@ -78,8 +79,8 @@ tailwind.config = {
       TECHNEXA blends cutting-edge development, cybersecurity, AI/ML and marketing to deliver measurable impact.
     </p>
     <div class="mt-8 flex flex-wrap justify-center gap-4 fade-in-up">
-      <a href="/contact.php" class="px-8 py-3 bg-secondary rounded-xl text-white hover:bg-accent">Request Consultation</a>
-      <a href="/services.php" class="px-8 py-3 border border-white/30 rounded-xl hover:bg-white/10">Explore Services</a>
+      <a href="contact.php" class="px-8 py-3 bg-secondary rounded-xl text-white hover:bg-accent">Request Consultation</a>
+      <a href="services.php" class="px-8 py-3 border border-white/30 rounded-xl hover:bg-white/10">Explore Services</a>
     </div>
   </div>
 </section>
@@ -169,6 +170,38 @@ tailwind.config = {
   </div>
 </section>
 
+<section class="bg-slate-100 py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-extrabold text-primary">Our Leadership</h2>
+      <p class="mt-4 text-slate-600 max-w-2xl mx-auto">Meet the people driving TECHNEXA’s vision and growth.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 gap-12">
+      
+      <!-- Founder & CEO -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition">
+        <img src="founder.png" alt="Founder & CEO" class="w-32 h-32 rounded-full mx-auto object-cover mb-4">
+        <h3 class="text-xl font-bold text-primary">Vaibhav Srivastav</h3>
+        <p class="text-secondary font-semibold">Founder & CEO</p>
+        <p class="mt-3 text-slate-600 text-sm leading-relaxed">
+          A technology-first entrepreneur who has steered TECHNEXA from a small dev shop into a full-service digital agency. Under his leadership the team has successfully delivered over 50 high-impact web, app and AI projects across diverse industries.
+        </p>
+      </div>
+      
+      <!-- Co-Founder -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition">
+        <img src="cofounder.jpg" alt="Co-Founder & COO" class="w-32 h-32 rounded-full mx-auto object-cover mb-4">
+        <h3 class="text-xl font-bold text-primary">Kunal Chauhan</h3>
+        <p class="text-secondary font-semibold">Co-Founder & CTO</p>
+        <p class="mt-3 text-slate-600 text-sm leading-relaxed">
+          A hands-on builder with a passion for scalable, secure systems. He leads operations and delivery at TECHNEXA, ensuring every website, app and cloud deployment meets world-class standards and keeps clients’ growth on track.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- PROCESS -->
 <!-- PROCESS -->
 <section id="process" class="relative bg-gradient-to-r from-secondary to-accent text-white py-20">
@@ -215,7 +248,7 @@ tailwind.config = {
 <section id="projects" class="max-w-7xl mx-auto px-6 py-20">
   <div class="flex items-end justify-between">
     <h2 class="text-4xl font-extrabold text-primary">Case Studies</h2>
-    <a href="/projects.php" class="text-secondary">View all →</a>
+    <a href="projects.php" class="text-secondary">View all →</a>
   </div>
   <div class="mt-10 grid gap-6 md:grid-cols-3">
     <?php
@@ -265,7 +298,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-6 py-16 text-center">
     <h2 class="text-3xl md:text-4xl font-extrabold">Ready to Build Something Extraordinary?</h2>
     <p class="mt-3 text-white/80 max-w-2xl mx-auto">Tell us about your goals. We’ll propose a practical roadmap and a transparent budget.</p>
-    <a href="/contact.php" class="mt-6 inline-block px-8 py-3 rounded-xl bg-white text-secondary hover:text-accent">Start a Project</a>
+    <a href="contact.php" class="mt-6 inline-block px-8 py-3 rounded-xl bg-white text-secondary hover:text-accent">Start a Project</a>
   </div>
 </section>
 
@@ -285,14 +318,14 @@ tailwind.config = {
     <div>
       <h4 class="font-semibold mb-3">Company</h4>
       <ul class="space-y-2 text-sm text-slate-600">
-        <li><a href="/projects.php">Projects</a></li>
-        <li><a href="/clients.php">Clients</a></li>
-        <li><a href="/contact.php">Contact</a></li>
+        <li><a href="projects.php">Projects</a></li>
+        <li><a href="clients.php">Clients</a></li>
+        <li><a href="contact.php">Contact</a></li>
       </ul>
     </div>
     <div>
       <h4 class="font-semibold mb-3">Contact</h4>
-      <p class="text-sm text-slate-600">hello@technexa.example<br>+91-00000-00000</p>
+      <p class="text-sm text-slate-600">technexa@technexasolutions.in<br>+91-81070-25579</p>
     </div>
   </div>
   <div class="text-center text-xs text-slate-500 py-4 border-t">© <?php echo date('Y'); ?> TECHNEXA. All rights reserved.</div>

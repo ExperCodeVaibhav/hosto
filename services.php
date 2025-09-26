@@ -1,4 +1,4 @@
-<?php require_once __DIR__ . '/../config/db.php'; ?>
+<?php require_once __DIR__ . '/config/db.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +21,7 @@ tailwind.config = {
 </head>
 <body class="bg-slate-50 text-slate-900 antialiased">
 
-<!-- HEADER -->
+<!-- HEADER with hamburger -->
 <header class="fixed top-0 w-full bg-white/100 backdrop-blur z-50 shadow-sm">
   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
     <a href="/" class="flex items-center gap-3">
@@ -29,13 +29,13 @@ tailwind.config = {
       <span class="font-extrabold text-xl">TECHNEXA</span>
     </a>
     <nav id="nav-links" class="hidden md:flex gap-6 text-sm">
-      <a href="/services.php" class="hover:text-secondary font-semibold text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
-      <a href="/contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="ml-3 px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent ">Get a Quote</a>
     </nav>
     <button id="hamburger" class="md:hidden flex flex-col gap-1.5">
       <span class="w-6 h-0.5 bg-slate-800"></span>
@@ -45,13 +45,13 @@ tailwind.config = {
   </div>
   <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
     <div class="px-6 py-4 flex flex-col gap-4 text-sm">
-      <a href="/services.php" class="hover:text-secondary font-semibold text-secondary">Services</a>
-      <a href="/about.php" class="hover:text-secondary">About</a>
-      <a href="/process.php" class="hover:text-secondary">Process</a>
-      <a href="/projects.php" class="hover:text-secondary">Case Studies</a>
-      <a href="/blog.php" class="hover:text-secondary">Blog</a>
-      <a href="/clients.php" class="hover:text-secondary">Our Clients</a>
-      <a href="/contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
+      <a href="services.php" class="hover:text-secondary">Services</a>
+      <a href="about.php" class="hover:text-secondary">About</a>
+      <a href="process.php" class="hover:text-secondary">Process</a>
+      <a href="projects.php" class="hover:text-secondary">Case Studies</a>
+      <a href="blog.php" class="hover:text-secondary">Blog</a>
+      <a href="clients.php" class="hover:text-secondary">Our Clients</a>
+      <a href="contact.php" class="px-4 py-2 bg-secondary text-white rounded-lg hover:bg-accent text-center">Get a Quote</a>
     </div>
   </div>
 </header>
